@@ -1,0 +1,8 @@
+﻿filename,method,reference,date,category
+01-notice.pdf,Text,REF-101,2026-11-01,Notice
+02-invoice.pdf,Text,REF-102,2026-11-02,Invoice
+03-letter.pdf,Text,REF-103,2026-11-03,Letter
+04-letter-copy.pdf,Text,REF-103,2026-11-03,Letter
+05-invalid-date.pdf,Text,REF-105,2026-02-30,Invoice
+06-incomplete.pdf,Text,REF-106,2026-11-04,
+07-scan.pdf,OCR,REF-107,2026-11-05,Notice
